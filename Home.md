@@ -58,6 +58,16 @@ How can one notice such a configuration is required ?
 | JMS                      | javax.jms.ObjectMessage                   | not yet                  |
 | JMS                      | javax.jms.StreamMessage                   | not yet                  |
 | JMS                      | javax.jms.TextMessage                     | not yet                  |
+| IBM WebSphere MQ classes for JMS| com.ibm.msg.client.jms.JmsMessageConsumer   | not yet         |
+| IBM WebSphere MQ classes for JMS| com.ibm.mq.jms.MQMessageConsumer            | not yet         |
+| IBM WebSphere MQ classes for JMS| com.ibm.mq.jms.MQQueueReceiver              | not yet         |
+| IBM WebSphere MQ classes for JMS| com.ibm.mq.jms.MQTopicSubscriber            | not yet         |
+| IBM WebSphere MQ classes for JMS| com.ibm.jms.BytesMessage                    | not yet         |
+| IBM WebSphere MQ classes for JMS| com.ibm.jms.MapMessage                      | not yet         |
+| IBM WebSphere MQ classes for JMS| com.ibm.jms.ObjectMessage                   | not yet         |
+| IBM WebSphere MQ classes for JMS| com.ibm.jms.StreamMessage                   | not yet         |
+| IBM WebSphere MQ classes for JMS| com.ibm.jms.JMSTextMessage                  | not yet         |
+
 
 **Upside** (not yet implemented)
 
@@ -71,7 +81,7 @@ and more to come as soon as reported by observation in the field and systematic 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with **all AIP versions from 8.3.3** and above, and will be also in future versions.
+This extension is compatible with **all AIP versions from 8.3.5** and above, and will be also in future versions.
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
@@ -167,6 +177,10 @@ none
 
 
 ## Version 2.2.0 Release Notes
+* Added classes from WebSphere MQ classes for JMS, found in App#6 of I...... (Spain) pilot      
+* Tested for blackbox file loading only.    
+
+## Version 2.3.0 Release Notes
 * For future release
 
 
