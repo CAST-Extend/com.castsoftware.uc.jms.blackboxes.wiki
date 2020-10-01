@@ -180,8 +180,9 @@ none
 * Added classes from WebSphere MQ classes for JMS, found in App#6 of I...... (Spain) pilot      
 * Tested for blackbox file loading only.    
 
-## Version 2.3.0 Release Notes
+## Version 2.3.1 Release Notes
+* Added classe javax.jms.MessageConsumer, found in JAR [wlthint3client]   
+
+## Version 2.4.0 Release Notes
 * For future release
-
-
 
