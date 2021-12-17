@@ -73,7 +73,9 @@ How can one notice such a configuration is required ?
 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| JMS                      | onMessage() (asynchronous receive)        | not yet defined         |         
+| JMS                      | onMessage() (asynchronous receive)        | Defined by implicit Blackbox since AIP 8.3.40, thanks to AIPCORE-2114 |         
+| Spring JMS               | onMessage(M message, Session session) (asynchronous receive) | TOBE : by implicit Blackbox since AIP 8.3.42, thanks to AIPCORE-3752 |  
+| Spring JMS               | All 12 receive() methods of JmsTemplate (synchronous receive)  | not yet defined | 
 
 and more to come as soon as reported by observation in the field and systematic researches
 
@@ -165,7 +167,8 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- define more methods (if other data acquisition methods exist in the JAR XXXXXX)
+- define more methods (if other data acquisition methods exist in the the JMS librarie(s))
+- align the definitons on Network.readAPI, valid since 8.3.25, and like the JMS onMessage() in now defined (8.3.40). This will trigger the new set of QRs "through API request"  
 
 <a name="RNs"></a>
 ## Release Notes
