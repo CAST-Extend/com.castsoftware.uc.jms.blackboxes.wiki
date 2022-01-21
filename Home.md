@@ -196,6 +196,7 @@ none
 ## Version 2.4.0 Release Notes
 * Added 15 methods for class JmsTemplate (Spring JMS)  
 
-## Version 2.5.0 Release Notes
-* For future release
+## Version 2.5.0 Release Notes (in PREPARATION)   
+* Moved all 51 definition from Network.read to Network.readAPI  
+* Added 12 methods for interface JmsOperations (Spring JMS)
 
