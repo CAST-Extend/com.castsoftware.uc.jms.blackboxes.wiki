@@ -75,7 +75,20 @@ How can one notice such a configuration is required ?
 | -------------------------|:----------------------------------------- |:----------------------- |
 | JMS                      | onMessage() (asynchronous receive)        | Defined by implicit Blackbox since AIP 8.3.40, thanks to AIPCORE-2114 |         
 | Spring JMS               | onMessage(M message, Session session) (asynchronous receive) | TOBE : by implicit Blackbox since AIP 8.3.42, thanks to AIPCORE-3752 |  
-| Spring JMS               | All 12 receive() methods of JmsTemplate (synchronous receive)  | not yet defined | 
+| Spring JMS               | The 15 synchronous receive methods of JmsTemplate below:    | not yet defined | 
+| Spring JMS               |                              doReceive x2                   | not yet defined | 
+| Spring JMS               |                              doSendAndReceive x1            | not yet defined | 
+| Spring JMS               |                              receive x3                     | not yet defined | 
+| Spring JMS               |                              receiveAndConvert x3           | not yet defined | 
+| Spring JMS               |                              receiveSelected x3             | not yet defined | 
+| Spring JMS               |                              receiveSelectedAndConvert x3   | not yet defined | 
+| Spring JMS               | Methods inherited from class org.springframework.jms.support.destination.JmsDestinationAccessor  receiveFromConsumer| not yet defined | 
+ 
+ 
+ 
+ 
+ 
+
 
 and more to come as soon as reported by observation in the field and systematic researches
 
