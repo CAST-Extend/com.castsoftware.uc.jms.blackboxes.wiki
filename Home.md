@@ -28,7 +28,7 @@ This extension provides a blackbox file defining additional `input methods` for 
 * When your JEE application uses JMS to acquire data (receive messages), and you want to enable User input check Data flow analyzer with accurate results regarding this input layer.    
 
 How can one notice such a configuration is required ?     
-* When the architecture review revealed that the application acquire data from an JMS queue or topic wit JMS API, IBM MQ with JMS or Spring JMS.    
+* When the architecture review revealed that the application acquire data from an JMS queue or topic with JMS API, IBM MQ with JMS or Spring JMS.    
 * When some System.Messaging methods are listed in the SecurityAnalyzer.log after the message :    
 **`2019-06-12 23:05:34,945 INFO  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets Method without neither implementation nor definition:`**      
 ...    
@@ -47,6 +47,14 @@ How can one notice such a configuration is required ?
 **[javax.jms-api-2.0.1]javax.jms.TextMessage.getText()**    
 [javax.jms-api-2.0.1]javax.jms.JMSException.+ctor(ref [ee.minimum-1.2.1]java.lang.String)    
 [javax.jms-api-2.0.1]javax.jms.JMSException.getLinkedException()    
+
+**[spring-1.2.8]org.springframework.jms.core.JmsTemplate.receive()**
+**[spring-1.2.8]org.springframework.jms.core.JmsTemplate.receiveAndConvert()**
+**[spring-1.2.8]org.springframework.jms.core.JmsTemplate.receiveAndConvert(ref [rt-1.7.0_79]java.lang.String)**
+**[spring-1.2.8]org.springframework.jms.core.JmsTemplate.receiveSelected(ref [rt-1.7.0_79]java.lang.String,ref [rt-1.7.0_79]java.lang.String)**
+**[spring-1.2.8]org.springframework.jms.core.JmsTemplate.receiveSelected(ref [rt-1.7.0_79]java.lang.String)**
+
+This means these methods are called but they are not defined.      
 
 **List of supported libraries and classes** (partial support) for the last release :    
 
@@ -138,9 +146,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 2019-06-13 00:44:14,357 INFO  CastIL.EntryPointFinder FindInputs Inputs:     
  [cast#lib]Network.read() (373)    
 ... (approx. 350 predefined methods listed)    
- [System.Web]System.Web.UI.ITextControl.get_Text() (0)                    -- end of input predefined methods    
-
-**TODO AGR: replace below message by JMS BB message**    
+ [System.Web]System.Web.UI.ITextControl.get_Text() (0)                    -- end of input predefined methods     
 
  **[JEE.JMS_2.2.0]com.ibm.mq.jms.MQMessageConsumer.receive() (1)**            -- custom definition for receive() is taken into account. The number (1) indicate the number of calls to this methods in application source code.    
 ...    
@@ -170,7 +176,6 @@ In addition to REST Operations exposed by Spring MVC (extension >= 1.7.0), this 
 # Limitations and potential enhancements
 
 - define more methods (if other data acquisition methods exist in the the JMS librarie(s))
-- align the definitons on Network.readAPI, valid since 8.3.25, and like the JMS onMessage() in now defined (8.3.40). This will trigger the new set of QRs "through API request"  
 
 <a name="RNs"></a>
 ## Release Notes
