@@ -142,7 +142,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 **TODO AGR: replace below message by JMS BB message**    
 
- **[MessageQueue.dll]System.Messaging.MessageQueue.Receive() (1)**            -- custom definition for readUTF() is taken into account. The number (1) indicate the number of calls to this methods in application source code.    
+ **[JEE.JMS_2.2.0]com.ibm.mq.jms.MQMessageConsumer.receive() (1)**            -- custom definition for receive() is taken into account. The number (1) indicate the number of calls to this methods in application source code.    
 ...    
 
 <a name="expect"></a>
@@ -151,13 +151,14 @@ As for any analysis, the following checks must be performed in order to ensure c
 Dataflow analysis will be enabled correctly for JEE applications using JMS API client to read message synchronously from a queue.    
 As a consequence, you may get flaws found in the log, and violations displayed in the Dashboard, as follow:     
 
-TOBE    
+TOBE :  add a screen-shot of Dashboard   
 
 
 <a name="rules"></a>
 ## List of quality rules
 
-none
+none defined, but a set of 24 injection rules "through API requests" (as of AIP 8.3.41) will be further **enabled** thanks to this extension.   
+In addition to REST Operations exposed by Spring MVC (extension >= 1.7.0), this extension defines data acquired from JMS queues and topics as tainted input.   
 
 
 <a name="KnownIssues"></a>
