@@ -21,14 +21,14 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides a blackbox file defining additional `input methods` for JMS, which is not covered by the standard configuration.
+This extension provides a blackbox file defining additional `input methods` for JMS APIs, which is not covered by the standard configuration.  
 
 <a name="situation"></a>
 # In what situation should you install this extension?    
 * When your JEE application uses JMS to acquire data (receive messages), and you want to enable User input check Data flow analyzer with accurate results regarding this input layer.    
 
 How can one notice such a configuration is required ?     
-* When the architecture review revealed that the application acquire data from an JMS queue.    
+* When the architecture review revealed that the application acquire data from an JMS queue or topic wit JMS API, IBM MQ with JMS or Spring JMS.    
 * When some System.Messaging methods are listed in the SecurityAnalyzer.log after the message :    
 **`2019-06-12 23:05:34,945 INFO  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets Method without neither implementation nor definition:`**      
 ...    
@@ -84,7 +84,7 @@ and more to come as soon as reported by observation in the field and systematic 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with **all AIP versions from 8.3.5** and above, and will be also in future versions.
+This extension is compatible with **all AIP versions from 8.3.25** and above, and will be also in future versions.
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
@@ -191,10 +191,10 @@ none
 * Added 15 methods for class JmsTemplate (Spring JMS)  
 
 ## Version 2.5.0 Release Notes 
-* Moved all 51 definition from Network.read to Network.readAPI
+* Moved all 51 definition from Network.read to Network.readAPI. This requires 8.3.25 as minimum (when Network.readAPI is defined).   
 * Splitted the unique .blackbox file into 3 separate .blackbox files, to ease maintainance and better control promotion to AIP Core   
 * Added 12 methods for interface JmsOperations (Spring JMS)
-* Fix in 1 receiveSelected method of JmsTemplate (Spring JMS)  
+* Fix in 1 receiveSelected method of JmsTemplate (Spring JMS) 
 
 ## Version 2.6.0 Release Notes
 For future release, based on feedback
