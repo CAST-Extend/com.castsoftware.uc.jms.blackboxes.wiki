@@ -68,6 +68,7 @@ How can one notice such a configuration is required ?
 | IBM WebSphere MQ classes for JMS| com.ibm.jms.StreamMessage                   | not yet         |
 | IBM WebSphere MQ classes for JMS| com.ibm.jms.JMSTextMessage                  | not yet         |
 | Spring JMS              | The 15 synchronous receive methods of JmsTemplate   | not yet         |
+| Spring JMS              | The 12 synchronous receive methods of JmsOperations   | not yet       |
 
 **Upside** (not yet implemented)
 
@@ -75,15 +76,8 @@ How can one notice such a configuration is required ?
 | -------------------------|:----------------------------------------- |:----------------------- |
 | JMS                      | onMessage() (asynchronous receive)        | Defined by implicit Blackbox since AIP 8.3.40, thanks to AIPCORE-2114 |         
 | Spring JMS               | onMessage(M message, Session session) (asynchronous receive) | TOBE : by implicit Blackbox since AIP 8.3.42, thanks to AIPCORE-3752 |  
-| Spring JMS               | synchronous receive methods of interface JmsOperations   | not yet defined | 
 | Spring JMS               | Methods inherited from class org.springframework.jms.support.destination.JmsDestinationAccessor  receiveFromConsumer| not yet defined | 
  
- 
- 
- 
- 
-
-
 and more to come as soon as reported by observation in the field and systematic researches
 
 
@@ -196,7 +190,12 @@ none
 ## Version 2.4.0 Release Notes
 * Added 15 methods for class JmsTemplate (Spring JMS)  
 
-## Version 2.5.0 Release Notes (in PREPARATION)   
-* Moved all 51 definition from Network.read to Network.readAPI  
+## Version 2.5.0 Release Notes 
+* Moved all 51 definition from Network.read to Network.readAPI
+* Splitted the unique .blackbox file into 3 separate .blackbox files, to ease maintainance and better control promotion to AIP Core   
 * Added 12 methods for interface JmsOperations (Spring JMS)
+* Fix in 1 receiveSelected method of JmsTemplate (Spring JMS)  
+
+## Version 2.6.0 Release Notes
+For future release, based on feedback
 
