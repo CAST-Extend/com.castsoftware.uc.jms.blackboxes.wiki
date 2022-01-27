@@ -202,6 +202,9 @@ In addition to REST Operations exposed by Spring MVC (extension >= 1.7.0), this 
 * Added 12 methods for interface JmsOperations (Spring JMS)
 * Fix in 1 receiveSelected method of JmsTemplate (Spring JMS) 
 
+## Version 2.5.1 Release Notes 
+* Fix in .bak files, to avoid Warning during blackbox loading   
+
 ## Version 2.6.0 Release Notes
 For future release, based on feedback
 
