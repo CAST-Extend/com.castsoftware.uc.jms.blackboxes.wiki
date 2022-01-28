@@ -83,7 +83,7 @@ This means these methods are called but they are not defined.
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
 | JMS                      | onMessage() (asynchronous receive)        | Defined by implicit Blackbox since AIP 8.3.40, thanks to AIPCORE-2114 |         
-| Spring JMS               | onMessage(M message, Session session) (asynchronous receive) | TOBE : by implicit Blackbox since AIP 8.3.42, thanks to AIPCORE-3752 |  
+| Spring JMS               | onMessage(M message, Session session) (asynchronous receive) | Defined by implicit Blackbox since AIP 8.3.42, thanks to AIPCORE-3752 |  
 | Spring JMS               | Methods inherited from class org.springframework.jms.support.destination.JmsDestinationAccessor  receiveFromConsumer| not yet defined | 
  
 and more to come as soon as reported by observation in the field and systematic researches
@@ -99,7 +99,7 @@ This extension is compatible with **all AIP versions from 8.3.25** and above, an
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 and CSS3 | Oracle | Microsoft |
+| CAST AIP release       | CSS3 and CSS4 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
 
