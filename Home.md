@@ -25,6 +25,7 @@ This extension provides a blackbox file defining additional `input methods` for 
 
 <a name="situation"></a>
 # In what situation should you install this extension?    
+* The extension is applicable from AIP 8.3.25 (inception of QRs "through API requests") till 8.3.42 (the definitions are promoted in AIP 8.4.43).    
 * When your JEE application uses JMS to acquire data (receive messages), and you want to enable User input check Data flow analyzer with accurate results regarding this input layer.    
 
 How can one notice such a configuration is required ?     
@@ -60,23 +61,23 @@ This means these methods are called but they are not defined.
 
 | Library name             | class package name                        | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:------------------------ |
-| JMS                      | javax.jms.JMSConsumer                     | not yet                  |
-| JMS                      | javax.jms.BytesMessage                    | not yet                  |
-| JMS                      | javax.jms.MapMessage                      | not yet                  |
-| JMS                      | javax.jms.ObjectMessage                   | not yet                  |
-| JMS                      | javax.jms.StreamMessage                   | not yet                  |
-| JMS                      | javax.jms.TextMessage                     | not yet                  |
-| IBM WebSphere MQ classes for JMS| com.ibm.msg.client.jms.JmsMessageConsumer   | not yet         |
-| IBM WebSphere MQ classes for JMS| com.ibm.mq.jms.MQMessageConsumer            | not yet         |
-| IBM WebSphere MQ classes for JMS| com.ibm.mq.jms.MQQueueReceiver              | not yet         |
-| IBM WebSphere MQ classes for JMS| com.ibm.mq.jms.MQTopicSubscriber            | not yet         |
-| IBM WebSphere MQ classes for JMS| com.ibm.jms.BytesMessage                    | not yet         |
-| IBM WebSphere MQ classes for JMS| com.ibm.jms.MapMessage                      | not yet         |
-| IBM WebSphere MQ classes for JMS| com.ibm.jms.ObjectMessage                   | not yet         |
-| IBM WebSphere MQ classes for JMS| com.ibm.jms.StreamMessage                   | not yet         |
-| IBM WebSphere MQ classes for JMS| com.ibm.jms.JMSTextMessage                  | not yet         |
-| Spring JMS              | The 15 synchronous receive methods of JmsTemplate   | not yet         |
-| Spring JMS              | The 12 synchronous receive methods of JmsOperations   | not yet       |
+| JMS                      | javax.jms.JMSConsumer                     | 8.3.43                  |
+| JMS                      | javax.jms.BytesMessage                    | 8.3.43                  |
+| JMS                      | javax.jms.MapMessage                      | 8.3.43                  |
+| JMS                      | javax.jms.ObjectMessage                   | 8.3.43                  |
+| JMS                      | javax.jms.StreamMessage                   | 8.3.43                  |
+| JMS                      | javax.jms.TextMessage                     | 8.3.43                  |
+| IBM WebSphere MQ classes for JMS| com.ibm.msg.client.jms.JmsMessageConsumer   | 8.3.43         |
+| IBM WebSphere MQ classes for JMS| com.ibm.mq.jms.MQMessageConsumer            | 8.3.43         |
+| IBM WebSphere MQ classes for JMS| com.ibm.mq.jms.MQQueueReceiver              | 8.3.43         |
+| IBM WebSphere MQ classes for JMS| com.ibm.mq.jms.MQTopicSubscriber            | 8.3.43         |
+| IBM WebSphere MQ classes for JMS| com.ibm.jms.BytesMessage                    | 8.3.43         |
+| IBM WebSphere MQ classes for JMS| com.ibm.jms.MapMessage                      | 8.3.43         |
+| IBM WebSphere MQ classes for JMS| com.ibm.jms.ObjectMessage                   | 8.3.43         |
+| IBM WebSphere MQ classes for JMS| com.ibm.jms.StreamMessage                   | 8.3.43         |
+| IBM WebSphere MQ classes for JMS| com.ibm.jms.JMSTextMessage                  | 8.3.43         |
+| Spring JMS              | The 15 synchronous receive methods of JmsTemplate   | not yet (TBC)        |
+| Spring JMS              | The 12 synchronous receive methods of JmsOperations   | not yet (TBC)      |
 
 **Upside** (not yet implemented)
 
@@ -203,7 +204,7 @@ In addition to REST Operations exposed by Spring MVC (extension >= 1.7.0), this 
 * Fix in 1 receiveSelected method of JmsTemplate (Spring JMS) 
 
 ## Version 2.5.1 Release Notes 
-* Fix in .bak files, to avoid Warning during blackbox loading   
+* Fix in .bak files (files removed), to avoid Warning during blackbox loading   
 
 ## Version 2.6.0 Release Notes
 For future release, based on feedback
