@@ -78,12 +78,19 @@ This means these methods are called but they are not defined.
 | IBM WebSphere MQ classes for JMS| com.ibm.jms.JMSTextMessage                  | 8.3.43         |
 | Spring JMS              | The 15 synchronous receive methods of JmsTemplate   | not yet (TBC)        |
 | Spring JMS              | The 12 synchronous receive methods of JmsOperations   | not yet (TBC)      |
+| Jakarta Messaging API  | jakarta.jms.JMSConsumer                     | not yet                  |
+| Jakarta Messaging API  | jakarta.jms.BytesMessage                    | not yet                  |
+| Jakarta Messaging API  | jakarta.jms.MapMessage                      | not yet                  |
+| Jakarta Messaging API  | jakarta.jms.ObjectMessage                   | not yet                  |
+| Jakarta Messaging API  | jakarta.jms.StreamMessage                   | not yet                  |
+| Jakarta Messaging API  | jakarta.jms.TextMessage                     | not yet                  |
 
 **Upside** (not yet implemented)
 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| JMS                      | onMessage() (asynchronous receive)        | Defined by implicit Blackbox since AIP 8.3.40, thanks to AIPCORE-2114 |         
+| JMS                      | onMessage() (asynchronous receive)        | Defined by implicit Blackbox since AIP 8.3.40, thanks to AIPCORE-2114 | 
+| Jakarta Messaging API    | onMessage() (asynchronous receive)        | To be defined by implicit Blackbox : Not yet  |    
 | Spring JMS               | onMessage(M message, Session session) (asynchronous receive) | Defined by implicit Blackbox since AIP 8.3.42, thanks to AIPCORE-3752 |  
 | Spring JMS               | Methods inherited from class org.springframework.jms.support.destination.JmsDestinationAccessor  receiveFromConsumer| not yet defined | 
  
@@ -129,7 +136,7 @@ Follow the process described in [Dataflow SME kit](https://extend.castsoftware.c
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described below:     
 **SecurityAnalyzer.log**     
-1) Check that the custom blackbox named **`JEE.JMS_2.1.0`** (version will vary) has been loaded correctly as follow:              
+1) Check that all the custom blackbox files, one is named **`JEE.JMS_2.1.0`** (version will vary) have been loaded correctly as follow:              
 
 2019-06-13 00:44:13,500 INFO  CastIL.Application AddBlackbox Adding blackbox C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.uc.jms.blackboxes\configuration\blackboxes\JEE.JMS.blackbox.xml     
 2019-06-13 00:44:13,505 INFO  CastIL.Blackboxes.BlackBoxHelper **Validate Validating JEE.JMS_2.1.0**     
@@ -207,5 +214,9 @@ In addition to REST Operations exposed by Spring MVC (extension >= 1.7.0), this 
 * Fix in .bak files (files removed), to avoid Warning during blackbox loading   
 
 ## Version 2.6.0 Release Notes
+* Support of Jakarta Messaging API (Move for JEE 8.0 to Jakarta EE 9.0)
+
+## Version 2.7.0 Release Notes
 For future release, based on feedback
+
 
